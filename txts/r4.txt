@@ -1,0 +1,35 @@
+Report on dynamic used libraries by ELF executables on /bin
+
+----------- x86-64 -----------
+libz.so.1 (31 execs)
+    -> /bin/as
+    -> /bin/curl
+    -> /bin/dpkg-deb
+    -> /bin/git
+    -> /bin/git-receive-pack
+    -> /bin/git-shell
+    -> /bin/git-upload-archive
+    -> /bin/git-upload-pack
+    -> /bin/gpg
+    -> /bin/gpgsplit
+    -> /bin/gpgv
+    -> /bin/lexgrog
+    -> /bin/man
+    -> /bin/man-recode
+    -> /bin/mandb
+    -> /bin/mksquashfs
+    -> /bin/python3
+    -> /bin/python3.14
+    -> /bin/readelf
+    -> /bin/rsync
+    -> /bin/scalar
+    -> /bin/snapfuse
+    -> /bin/sqfscat
+    -> /bin/sqfstar
+    -> /bin/ssh
+    -> /bin/ssh-keyscan
+    -> /bin/sudoreplay.ws
+    -> /bin/unsquashfs
+    -> /bin/wget
+    -> /bin/x86_64-linux-gnu-as
+    -> /bin/x86_64-linux-gnu-readelf
